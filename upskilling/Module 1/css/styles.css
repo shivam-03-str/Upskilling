@@ -1,0 +1,155 @@
+```css
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body Styles */
+body{
+    font-family:'Poppins', sans-serif;
+
+    background-color:#eaeaea;
+
+    background-image:url("background.jpg");
+    background-size:cover;
+}
+
+/* Header Styles */
+#mainHeader{
+    background:rgba(0,123,255,0.8);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+/* Element Selector */
+h2{
+    color:#003366;
+}
+
+/* Class Selector */
+.eventCard{
+    border:2px solid #333;
+    padding:20px;
+    margin:20px;
+    background:#ffffff;
+}
+
+/* Group Selector */
+h3,p{
+    margin:10px;
+}
+
+/* Gradient */
+.sectionTitle{
+    background:linear-gradient(to right,
+    #007BFF,#00D4FF);
+
+    color:white;
+    padding:10px;
+}
+
+/* Typography */
+p{
+    font-size:16px;
+    line-height:1.8;
+    letter-spacing:1px;
+    text-align:justify;
+}
+
+/* Navigation */
+nav ul{
+    list-style-type:none;
+    padding:10px;
+}
+
+nav li{
+    display:inline;
+    margin:10px;
+}
+
+/* Link States */
+a:link{
+    color:blue;
+}
+
+a:visited{
+    color:purple;
+}
+
+a:hover{
+    color:red;
+}
+
+a:active{
+    color:green;
+}
+
+/* Table Styling */
+table{
+    width:80%;
+    margin:20px;
+    border-collapse:collapse;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#007BFF;
+    color:white;
+}
+
+tr:nth-child(even){
+    background:#dddddd;
+}
+
+/* Form Field Outline */
+input:focus{
+    outline:3px solid orange;
+}
+
+/* Multi Column Layout */
+.news{
+    column-count:2;
+    column-gap:30px;
+    column-rule:1px solid gray;
+    margin:20px;
+}
+
+/* Visibility Hidden */
+.hiddenBox{
+    visibility:hidden;
+}
+
+/* Display None */
+.noneBox{
+    display:none;
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+    nav li{
+        display:block;
+        margin:10px;
+    }
+
+    body{
+        font-size:14px;
+    }
+
+    table{
+        width:100%;
+    }
+
+    .eventCard{
+        margin:10px;
+    }
+}
+```
